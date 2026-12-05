@@ -6,12 +6,12 @@ require (
 	github.com/gofiber/fiber/v2 v2.52.16
 	github.com/kartaladev/doger v0.0.0-00010101000000-000000000000
 	github.com/stretchr/testify v1.12.1
-	github.com/valyala/fasthttp v1.80.0
+	github.com/valyala/fasthttp v1.81.0
 )
 
 require (
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/klauspost/compress v1.20.4 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/mattn/go-runewidth v0.0.16 // indirect
