@@ -3,7 +3,7 @@ module github.com/kartaladev/doger/events/sql
 go 1.27
 
 require (
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/kartaladev/doger v0.0.0-00010101000000-000000000000
 	github.com/kartaladev/doger/events/sqltx v0.0.0-00010101000000-000000000000
